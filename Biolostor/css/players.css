@@ -1,0 +1,13 @@
+#player-list {
+    margin-top: 20px;
+}
+
+#player-list p {
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 6px auto;
+    width: 90%;
+    max-width: 300px;
+    font-size: 16px;
+}

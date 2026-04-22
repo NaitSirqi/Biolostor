@@ -1,0 +1,11 @@
+#links 
+{
+    margin-top: 40px;
+}
+
+#links a 
+{
+    display: block;
+    width: 200px;
+    margin: 10px auto;
+}

@@ -1,0 +1,24 @@
+h1 {
+    color: #38bdf8;
+}
+
+.red {
+    color: #ef4444;
+    font-size: 22px;
+}
+
+.green {
+    color: #22c55e;
+    font-size: 22px;
+}
+
+h3 {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+p {
+    margin-top: 15px;
+    font-size: 16px;
+    opacity: 0.8;
+}
